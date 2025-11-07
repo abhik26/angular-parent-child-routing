@@ -1,0 +1,16 @@
+/* div.inline {
+	display: inline-block;
+} */
+.container .inline {
+	overflow: auto;
+}
+
+.container .inline {
+	width: 50%;
+	float: left;
+}
+
+.list {
+	overflow-y: auto;
+	height: 95vh;
+}

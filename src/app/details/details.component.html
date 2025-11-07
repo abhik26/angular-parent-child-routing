@@ -1,0 +1,18 @@
+<div *ngIf="currentData">
+	<!-- <span>Data Details</span> -->
+	<table border="1" class="center">
+		<caption>Data details</caption>
+		<tr>
+			<th>user id</th>
+			<th>id</th>
+			<th>title</th>
+			<th>completed</th>
+		</tr>
+		<tr>
+			<td>{{currentData.userId}}</td>
+			<td>{{currentData.id}}</td>
+			<td>{{currentData.title}}</td>
+			<td>{{currentData.completed}}</td>
+		</tr>
+	</table>
+</div>

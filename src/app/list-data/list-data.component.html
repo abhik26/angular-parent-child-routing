@@ -1,0 +1,15 @@
+<div class="container">
+	<div class="inline">
+		<span>Data list</span>
+		<div class="list">
+			<ol>
+				<li *ngFor="let d of dataList"><a routerLink="" (click)="setChildData(d)">{{ d.title }}</a>
+				</li>
+			</ol>
+		</div>
+	</div>
+	<div class="inline" *ngIf="dataDetails && dataDetails">
+		<!-- <router-outlet></router-outlet> -->
+		<app-details [currentData]="dataDetails"></app-details>
+	</div>
+</div>
